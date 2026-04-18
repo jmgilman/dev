@@ -36,7 +36,7 @@ Rationale:
 
 This has historically always been confusing to me when it comes to writing Bash
 scripts. That is, until, I came across an article that explained the `[` symbol
-is a builtin and in some cases, an actual program. Thus, the first the I wrote:
+is a builtin and in some cases, an actual program. Thus, the first time I wrote:
 
 ```bash
 man [
